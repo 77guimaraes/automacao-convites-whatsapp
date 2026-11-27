@@ -26,7 +26,7 @@ Pipeline de automação local desenvolvido para gerenciar e disparar convites pe
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/77guimaraes/automacao-convites-whatsapp.git](https://github.com/77guimaraes/automacao-convites-whatsapp.git)
+   git clone https://github.com/77guimaraes/automacao-convites-whatsapp.git
    cd automacao-convites-whatsapp
    ```
 
